@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.webp">
-  <img src="./assets/profile-light.webp" width="1200" height="400" alt="Deependra Bhatta, Platform and DevOps Engineer in Kathmandu, Nepal">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/engineering-light.webp">
+  <img src="./assets/engineering-light.webp" alt="Platform and DevOps engineering across infrastructure as code, delivery pipelines, and reliability">
 </picture>
 
 [**Portfolio ↗**](https://deependrabhatta.com.np) · [Engineering notes](https://blogs.deependrabhatta.com.np) · [Résumé](https://deependrabhatta.com.np/resume) · [LinkedIn](https://www.linkedin.com/in/deependra-bhatta-15a1ba203/) · [Email](mailto:bhattadeependra05@gmail.com)
@@ -14,7 +14,7 @@ I build and operate production infrastructure for teams in Nepal and Australia. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.png">
-    <img src="./assets/activity-light.png" width="1200" height="336" alt="GitHub contributions by day over the past year and public repository count">
+    <img src="./assets/activity-light.png" alt="GitHub contributions by day over the past year and public repository count">
   </picture>
 </a>
 
