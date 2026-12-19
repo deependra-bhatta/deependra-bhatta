@@ -4,7 +4,7 @@
   <img src="./assets/engineering-light.webp" alt="Platform and DevOps engineering across infrastructure as code, delivery pipelines, and reliability">
 </picture>
 
-[**Portfolio ↗**](https://deependrabhatta.com.np) · [Engineering notes](https://blogs.deependrabhatta.com.np) · [Résumé](https://deependrabhatta.com.np/resume) · [LinkedIn](https://www.linkedin.com/in/deependra-bhatta-15a1ba203/) · [Email](mailto:bhattadeependra05@gmail.com)
+<p><a href="https://deependrabhatta.com.np"><img src="./assets/links/portfolio.svg" width="18" height="18" align="absmiddle" alt=""> <strong>Portfolio</strong></a> · <a href="https://blogs.deependrabhatta.com.np"><img src="./assets/links/notes.svg" width="18" height="18" align="absmiddle" alt=""> Engineering notes</a> · <a href="https://deependrabhatta.com.np/resume"><img src="./assets/links/resume.svg" width="18" height="18" align="absmiddle" alt=""> Résumé</a> · <a href="https://www.linkedin.com/in/deependra-bhatta-15a1ba203/"><img src="./assets/links/linkedin.svg" width="18" height="18" align="absmiddle" alt=""> LinkedIn</a> · <a href="mailto:bhattadeependra05@gmail.com"><img src="./assets/links/email.svg" width="18" height="18" align="absmiddle" alt=""> Email</a></p>
 
 I build and operate production infrastructure for teams in Nepal and Australia. My work spans cloud infrastructure, deployment automation, observability, and recovery. I care about knowing what failed, where to look, and how to bring a service back.
 
