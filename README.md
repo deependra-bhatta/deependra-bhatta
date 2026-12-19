@@ -8,6 +8,27 @@
 
 I build and operate production infrastructure for teams in Nepal and Australia. My work spans cloud infrastructure, deployment automation, observability, and recovery. I care about knowing what failed, where to look, and how to bring a service back.
 
+## GitHub activity
+
+<a href="https://github.com/deependra-bhatta?tab=overview">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.png">
+    <img src="./assets/activity-light.png" width="1200" height="336" alt="GitHub contributions by day over the past year and public repository count">
+  </picture>
+</a>
+
+[Browse public repositories →](https://github.com/deependra-bhatta?tab=repositories)
+
+## Tools I work with
+
+| Area | Stack |
+| --- | --- |
+| Cloud & infrastructure | ![AWS](assets/stack/aws.svg) ![Terraform](assets/stack/terraform.svg) ![Ansible](assets/stack/ansible.svg) ![Linux](assets/stack/linux.svg) |
+| Containers & delivery | ![Kubernetes](assets/stack/kubernetes.svg) ![Docker](assets/stack/docker.svg) ![GitHub Actions](assets/stack/actions.svg) |
+| Observability & identity | ![Prometheus](assets/stack/prometheus.svg) ![Grafana](assets/stack/grafana.svg) ![Vault](assets/stack/vault.svg) |
+| Automation & data | ![Python](assets/stack/python.svg) ![PostgreSQL](assets/stack/postgres.svg) |
+
 ## Selected engineering work
 
 **[An observability platform that monitors its own alerts](https://deependrabhatta.com.np/projects/observability-platform)**<br>
@@ -22,7 +43,15 @@ Automated encrypted database backups and tested restores so recovery could be ve
 **[PipelineWatch](https://deependrabhatta.com.np/projects/pipelinewatch)**<br>
 Built a FastAPI and React dashboard that brings GitHub Actions deployments across repositories into one view and alerts on failed runs.
 
-[Explore all projects →](https://deependrabhatta.com.np/#work) · [See live deployments →](https://deependrabhatta.com.np/#sites)
+[Explore all projects →](https://deependrabhatta.com.np/#work)
+
+## Production sites
+
+| [SBR Success](https://sbrsuccess.com.au/) | [DevPulse](https://devpulse.info/) | [Southwestern](https://southwestern.edu.np/) |
+| :---: | :---: | :---: |
+| [![SBR Success website preview](assets/sbr.webp)](https://sbrsuccess.com.au/) | [![DevPulse website preview](assets/devpulse.webp)](https://devpulse.info/) | [![Southwestern website preview](assets/southwestern.webp)](https://southwestern.edu.np/) |
+
+[See the full deployment gallery →](https://deependrabhatta.com.np/#sites)
 
 ## Engineering notes
 
@@ -32,11 +61,8 @@ Built a FastAPI and React dashboard that brings GitHub Actions deployments acros
 
 [Browse the blog →](https://blogs.deependrabhatta.com.np) · [Explore the DevOps roadmap →](https://blogs.deependrabhatta.com.np/roadmap/devops)
 
-<details>
-<summary><strong>Public code and hands-on labs</strong></summary>
+## Public code and hands-on labs
 
 - [Java Task Manager](https://github.com/deependra-bhatta/Simple_Java_TM/tree/harbor) — Java application and deployment practice
 - [Ansible Project](https://github.com/deependra-bhatta/Ansible_Project) — infrastructure automation practice
 - [DevConnector](https://github.com/deependra-bhatta/Django_React_application) — Django and React application
-
-</details>
